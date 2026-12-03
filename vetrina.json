@@ -1,0 +1,55 @@
+{
+  "id": "arianna",
+  "nome": "ARIANNA",
+  "versione": "1.2.2",
+  "tag": "v1.2.2",
+  "pacchetto": "rp-arianna",
+  "comando": "rp-arianna",
+  "sottotitolo": "",
+  "a_cosa_serve": "**Il filo di Arianna: come nel labirinto del mito, dipana il percorso dei tuoi pacchetti hop dopo hop, fino all'uscita.**",
+  "punti": [
+    "🧵 **Traceroute dal vivo:** `traceroute` / `tracepath` (su Windows `tracert`), IPv4 e IPv6, con il log in tempo reale; si ferma da solo dopo troppi hop senza risposta.",
+    "📍 **Nodi dove stanno davvero:** la città dei router da RIPE IPmap, provider, AS e gli altri IP da ip-api.com, con una cache locale; nel dettaglio di ogni nodo c'è la fonte della posizione.",
+    "⚠️ **Avvisi onesti:** segnala gli IP anycast e le posizioni incompatibili con i tempi di risposta, spiegando il perché.",
+    "🗺️ **Mappa 2D e globo 3D:** tour animato degli hop, tratto evidenziato e dettaglio di ogni nodo (latenze, città, ISP, AS, DNS inverso).",
+    "🏁 **Parte da te:** il percorso comincia dal tuo IP pubblico; gli hop della rete locale restano nella lista come «privati».",
+    "💾 **Esportazioni:** CSV, JSON e immagine PNG.",
+    "🦅 **Dentro GRIFONE:** in modalità incorporata la mappa e la catena dei nodi diventano finestre di GRIFONE, con il tasto destro per usare un hop come bersaglio.",
+    "🐧 **Red Penguin Software:** tema giorno/notte comune, Credits, chiave ArcGIS facoltativa da IGLOO, importa/esporta dei parametri; nelle macchine virtuali la mappa si disegna da sola in software."
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\n- Debian 13, LMDE 7 o derivate; le dipendenze (PyQt6, Qt WebEngine, requests, traceroute) le installa apt.\n- Connessione a internet per la posizione dei nodi e per le mappe; il globo 3D si scarica al primo uso.\n- Facoltativa: una chiave ArcGIS, inserita in IGLOO, per i servizi ufficiali Esri.",
+    "## Installazione\n\n```bash\nsudo apt install ./rp-arianna_*_all.deb\nrp-arianna        # oppure: menu › Red Penguin Software › ARIANNA\n```\n\nSu Windows: setup `.exe` nella stessa Release, quando c'è.",
+    "## Uso lecito\n\nDiagnostica di rete, studio e verifiche su sistemi propri o autorizzati. Le posizioni sono affidabili a livello di città o di paese, non di edificio. Software fornito «così com'è»."
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin Software",
+  "file": [
+    {
+      "nome": "rp-arianna_1.2.2_all.deb",
+      "sha256": "8aa475b5ba85b29fed3781ee6fb959603230571e39fdc9645cc79ff316b92b9f"
+    },
+    {
+      "nome": "ARIANNA-1.2.2-setup.exe",
+      "sha256": "9d69aa32ecd9e234d1251e7ac7ceb730377792eeb5948127700f34b90aa5815d",
+      "windows": true
+    }
+  ],
+  "pdf": [
+    "ARIANNA_v1.2.2_Scheda.pdf",
+    "ARIANNA_v1.2.2_Manuale_Operativo.pdf",
+    "ARIANNA_Credits.pdf"
+  ],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/ARIANNA",
+  "gruppo": "software",
+  "aggiornato": "2026-12-03",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/ARIANNA/releases/download/v1.2.2/rp-arianna_1.2.2_all.deb",
+  "setup": "https://github.com/Redpenguin67/ARIANNA/releases/download/v1.2.2/ARIANNA-1.2.2-setup.exe"
+}
